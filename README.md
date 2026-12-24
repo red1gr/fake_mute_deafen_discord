@@ -1,7 +1,7 @@
 # FAKE MUTE DEAFEN DISCORD
 
-[![GitHub issues](https://img.shields.io/github/issues/red1gr/fake_mute_deafen?style=for-the-badge&logo=github&logoColor=white)](https://github.com/red1gr/fake_mute_deafen/issues)
-[![GitHub license](https://img.shields.io/github/license/red1gr/fake_mute_deafen?style=for-the-badge&logo=apache&logoColor=white)](LICENSE)
+[![GitHub issues](https://img.shields.io/github/issues/red1gr/fake_mute_deafen_discord?style=for-the-badge&logo=github&logoColor=white)](https://github.com/red1gr/fake_mute_deafen_discord/issues)
+[![GitHub license](https://img.shields.io/github/license/red1gr/fake_mute_deafen_discord?style=for-the-badge&logo=apache&logoColor=white)](LICENSE)
 
 ## OVERVIEW
 
@@ -26,12 +26,12 @@ This project provides a JavaScript implementation designed to simulate mute and 
 1. **Clone the Repository**
     - Download the project files to your local machine.
     ```bash
-    git clone https://github.com/red1gr/fake_mute_deafen.git
+    git clone https://github.com/red1gr/fake_mute_deafen_discord.git
     ```
 2. **Locate the Script**
     - Navigate to the root directory to access the main logic file.
     ```text
-    fake_mute_deafen/
+    fake_mute_deafen_discord/
     └── fake_mute_ds.js
     ```
 3. **Execute the Script**
@@ -40,7 +40,7 @@ This project provides a JavaScript implementation designed to simulate mute and 
 ## PROJECT STRUCTURE
 
 ```
-fake_mute_deafen/
+fake_mute_deafen_discord/
 └── fake_mute_ds.js # Main script for simulating mute and deafen states
 ```
 
@@ -54,5 +54,5 @@ THIS PROJECT IS LICENSED UNDER THE [APACHE-2.0](LICENSE) - SEE THE [LICENSE](LIC
 
 ## SUPPORT & CONTACT
 
-- ISSUES: [GITHUB ISSUES](https://github.com/red1gr/fake_mute_deafen/issues)
+- ISSUES: [GITHUB ISSUES](https://github.com/red1gr/fake_mute_deafen_discord/issues)
 - CONTACT: [SUPPORT CONTACT](mailto:mail@red1gr.dev)
